@@ -77,3 +77,5 @@ This project is licensed under the [MIT License](LICENSE).
 Created by [0xmaximal](https://github.com/0xmaximal) — feel free to get in touch!
 
 ---
+
+dogasezer
