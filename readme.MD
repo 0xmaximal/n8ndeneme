@@ -74,8 +74,9 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Contact
 
-Created by [0xmaximal](https://github.com/0xmaximal) — feel free to get in touch!
+Created by [0xmaximal](https://github.com/0xmaximal) â feel free to get in touch!
 
 ---
 
+dogasezer
 dogasezer
