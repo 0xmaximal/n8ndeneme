@@ -1,0 +1,9 @@
+CREATE TABLE musteri (
+    id SERIAL PRIMARY KEY,
+    ad VARCHAR(100) NOT NULL,
+    soyad VARCHAR(100) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    telefon VARCHAR(20),
+    adres TEXT,
+    kayit_tarihi TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP
+);
