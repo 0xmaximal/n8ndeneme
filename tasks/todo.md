@@ -1,0 +1,5 @@
+- [ ] Plan the work with todos
+- [ ] Inspect the relevant code
+- [ ] Implement the change
+- [ ] State the verification steps
+- [ ] Post a short progress comment back to the issue when done
